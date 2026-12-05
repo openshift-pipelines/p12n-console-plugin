@@ -1,4 +1,4 @@
-ARG BUILDER=registry.redhat.io/ubi9/nodejs-22@sha256:fe0ceb2c5e0e01453e771b1bdbb016abf9917bd1fe56dc18a376ce9a7cc3dd74
+ARG BUILDER=registry.redhat.io/ubi9/nodejs-22@sha256:b3f1ebd061de5a7fe534dd675dc7a702ae6d14d02698af18365b7298e9e4754a
 ARG NGX_RUNTIME=registry.access.redhat.com/ubi9/nginx-124@sha256:49fbae3ebb6aa8be3944137abc5de4e6bca0b3aae731ef65797314eab65cf3ae
 
 FROM $BUILDER AS builder-ui
