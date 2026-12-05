@@ -1,4 +1,4 @@
-ARG NJS_BUILDER=registry.access.redhat.com/ubi10/nodejs-24:latest@sha256:228c8675a62feb55f88dc9dee94d5a82e6f0e887ec47bd8f5e524a797a0984d7
+ARG NJS_BUILDER=registry.access.redhat.com/ubi10/nodejs-24:latest@sha256:2bd1585c1bb22610b054ddcc30f2aa73a726cf8e90a93bc6e3cdf94e94273e3d
 ARG NGX_RUNTIME=registry.access.redhat.com/ubi10/nginx-126:latest@sha256:8e85a835878b40710c812342de5a05d3e40d494440157962c9b17f4b04fef096
 
 FROM $NJS_BUILDER AS builder-ui
